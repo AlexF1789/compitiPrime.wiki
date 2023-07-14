@@ -44,6 +44,6 @@ In questa pagina è possibile consultare lo stato di avanzamento di controllo de
 | 40 | - |
 | 41 | - |
 
-Per le correzioni si intendono sia quelle sul testo che quelle sul risultato. Un esercizio non controllato presenta il simbolo (-), un esercizio corretto con il simbolo (✔) mentre un esercizio segnalato ma non corretto con il simbolo (✘).
+Per le correzioni si intendono sia quelle sul testo che quelle sul risultato. Un esercizio non controllato presenta il simbolo (-), un esercizio corretto con il simbolo (✓) mentre un esercizio segnalato ma non corretto con il simbolo (✘).
 
 Le correzioni possono essere apportarte contribuendo al repository o commentando.
