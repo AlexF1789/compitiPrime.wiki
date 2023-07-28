@@ -1,3 +1,7 @@
+## Completamento correzione
+La correzione è stata completata, in corrispondenza con il rilascio della versione 3, il 28 luglio 2023. Rispetto alla traccia è stato solo modificato l'esercizio 19g il cui testo è stato modificato per via dell'insensatezza della traccia (6:26).
+
+## Tabella della correzione
 In questa pagina è possibile consultare lo stato di avanzamento di controllo degli esercizi. Ogni segnalazione e correzione è naturalmente ben accetta e ricercata.
 
 | esercizio  | stato |
@@ -18,9 +22,9 @@ In questa pagina è possibile consultare lo stato di avanzamento di controllo de
 | 14 | ✓ |
 | 15 | ✓ |
 | 16 | ✓ |
-| 17 | ✘ |
+| 17 | ✓ |
 | 18 | ✓ |
-| 19 | ✘ (punto g) |
+| 19 | ✓ |
 | 20 | NC |
 | 21 | NC |
 | 22 | NC |
@@ -29,20 +33,22 @@ In questa pagina è possibile consultare lo stato di avanzamento di controllo de
 | 25 | NC |
 | 26 | ✓ |
 | 27 | NC |
-| 28 | - |
-| 29 | - |
-| 30 | - |
+| 28 | ✓ |
+| 29 | ✓ |
+| 30 | NC |
 | 31 | ✓ |
 | 32 | ✓ |
-| 33 | - |
-| 34 | - |
-| 35 | - |
-| 36 | - |
-| 37 | - |
-| 38 | - |
-| 39 | - |
-| 40 | - |
-| 41 | - |
+| 33 | NC |
+| 34 | NC |
+| 35 | NC |
+| 36 | ✓ |
+| 37 | ✓ |
+| 38 | ✓ |
+| 39 | ✓ |
+| 40 | ✓ |
+| 41 | ✓ |
+
+## Legenda
 
 Per le correzioni si intendono sia quelle sul testo che quelle sul risultato. Un esercizio non controllato presenta il simbolo (-), un esercizio corretto con il simbolo (✓) mentre un esercizio segnalato ma non corretto con il simbolo (✘).
 
